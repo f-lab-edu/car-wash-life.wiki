@@ -1,6 +1,6 @@
-![Car Wash Life 상세 ERD](https://raw.githubusercontent.com/wiki/f-lab-edu/car-wash-life/images/erd-detailed.svg?v=a99c3763bcfe)
+![Car Wash Life 상세 ERD](https://raw.githubusercontent.com/wiki/f-lab-edu/car-wash-life/images/erd-detailed-a99c3763bcfe.svg)
 
-[ERD 크게 보기](https://raw.githubusercontent.com/wiki/f-lab-edu/car-wash-life/images/erd-detailed.svg?v=a99c3763bcfe)
+[ERD 크게 보기](https://raw.githubusercontent.com/wiki/f-lab-edu/car-wash-life/images/erd-detailed-a99c3763bcfe.svg)
 
 ### members · [Member](https://github.com/f-lab-edu/car-wash-life/blob/9dcf9c0c7bf334fd36020dbf1736b6f15ee44c7b/src/main/java/me/ngyu/carwashlife/application/member/domain/Member.java)
 
