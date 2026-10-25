@@ -7,3 +7,8 @@
 **데이터 모델**
 
 [상세 ERD](https://github.com/f-lab-edu/car-wash-life/wiki/ERD)
+
+**성능 측정**
+
+- [세차장 상세 조회 개선 전후](https://github.com/f-lab-edu/car-wash-life/wiki/세차장-상세-조회-개선-전-후-PostgreSQL-성능-측정)
+- [지도 범위 조회 기준과 성능 측정](https://github.com/f-lab-edu/car-wash-life/wiki/지도-범위-조회-PostgreSQL-성능-측정)
